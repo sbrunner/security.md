@@ -25,7 +25,6 @@ security-md = "security_md.cli:main"
 
 [tool.poetry.dependencies]
 python = ">=3.9,<4.0"
-markdown-table = "2020.12.3"
 defusedxml = "0.7.1"
 markdown = "3.7"
 
