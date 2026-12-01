@@ -19,7 +19,7 @@ class Security:
 
     headers: list[str]
     data: list[list[str]]
-    _row: Optional[list[str]] = None
+    _row: list[str] | None = None
 
     def __init__(self, status: str, check: bool = True):
         """
