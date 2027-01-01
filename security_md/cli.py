@@ -1,4 +1,4 @@
-# Copyright (c) 2024-2026, Stéphane Brunner
+# Copyright (c) 2024-2027, Stéphane Brunner
 
 """Command line interface for the security_md package."""
 
